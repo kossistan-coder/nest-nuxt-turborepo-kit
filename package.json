@@ -6,7 +6,8 @@
   "author": "",
   "license": "UNLICENSED",
   "scripts": {
-    "dev": "turbo run dev",
+    "dev": "NUXT_TELEMETRY_DISABLED=1 turbo run dev --parallel",
+    "serve": "NUXT_TELEMETRY_DISABLED=1 turbo run dev --filter=api --filter=web --parallel",
     "build": "turbo run build",
     "test": "turbo run test",
     "test:e2e": "turbo run test:e2e",
